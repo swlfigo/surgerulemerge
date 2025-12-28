@@ -1,0 +1,15 @@
+# Example custom rules
+# Add your Surge rules here
+
+# Block ads
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+DOMAIN-SUFFIX,doubleclick.net,REJECT
+
+# Direct China domains
+DOMAIN-SUFFIX,baidu.com,DIRECT
+DOMAIN-SUFFIX,qq.com,DIRECT
+
+# Proxy specific domains
+DOMAIN-SUFFIX,google.com,Proxy
+DOMAIN-SUFFIX,youtube.com,Proxy
+DOMAIN-SUFFIX,twitter.com,Proxy
